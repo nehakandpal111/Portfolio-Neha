@@ -1,0 +1,1 @@
+This is a modern, recruiter-ready React-based personal portfolio website built with Vite. It has been specifically structured to highlight strong technical skills, API integration, full stack architecture, and project execution targeted at serious tech roles.
